@@ -15,6 +15,9 @@ app.get("/", (req,res)=>{
     res.send("API Running");
 });
 
+app.get("/", (req, res) => {
+  res.send("Store Inventory API Running Successfully");
+});
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, ()=>{
